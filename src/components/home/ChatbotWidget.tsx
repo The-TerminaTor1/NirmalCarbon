@@ -68,7 +68,7 @@ const ChatbotWidget = () => {
     } else if (lowerQuestion.includes("reward")) {
       return "Earn credits by contributing to projects, then redeem them in our Rewards Shop for gift cards, eco-friendly products, and exclusive offers from partner brands!";
     } else if (lowerQuestion.includes("price") || lowerQuestion.includes("cost")) {
-      return "Prices vary by project type. Individual contributions start from ₹399, while corporate credit purchases range from $8-18 per credit depending on the project.";
+      return "Prices vary by project type. Individual contributions start from ₹399, while corporate credit purchases range from ₹8-18 per credit depending on the project.";
     } else if (lowerQuestion.includes("firm") || lowerQuestion.includes("upload")) {
       return "Firms can upload and manage projects through the Marketplace. You'll need verification documents, project details, and proof of impact. Our team reviews all submissions within 48 hours.";
     } else {
